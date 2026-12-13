@@ -74,3 +74,12 @@ export function toggleTick(id: string) {
 export function resetTicks() {
   write({});
 }
+
+/** Changes the visit date of a ticked place. `day` is a Bahrain date, YYYY-MM-DD. */
+export function setTickDate(id: string, day: string) {
+  const current = getSnapshot();
+  if (!current[id] || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return;
+  // Noon in Bahrain, so the stored instant shows as the same calendar day there.
+  const iso = new Date(`${day}T12:00:00+03:00`).toISOString();
+  write({ ...current, [id]: iso });
+}
