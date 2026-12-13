@@ -1,0 +1,2666 @@
+{
+  "categories": [
+    {
+      "id": "muharraq-nights-stations",
+      "name_en": "Muharraq Nights Stations",
+      "name_ar": "محطات ليالي المحرّق",
+      "locations": [
+        {
+          "id": "al-hala-plot",
+          "name_en": "Al Hala Plot",
+          "name_ar": "أرض الحالة",
+          "places": [
+            {
+              "id": "al-hala-plot--alsikka",
+              "name_en": "Alsikka",
+              "name_ar": "السّكة",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-shomeli-plot",
+          "name_en": "Al Shomeli Plot",
+          "name_ar": "أرض الشوملي",
+          "places": [
+            {
+              "id": "al-shomeli-plot--arts-and-crafts-with-calmmess",
+              "name_en": "Arts and Crafts with Calmmess",
+              "name_ar": "فنون وحِرَف مع كالمِس",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "the-art-station",
+          "name_en": "The Art Station",
+          "name_ar": "المحطة الفنية",
+          "places": [
+            {
+              "id": "the-art-station--rise-bakehouse",
+              "name_en": "Rise Bakehouse",
+              "name_ar": "رايز بيك هاوس",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "the-art-station--public-pages",
+              "name_en": "Public Pages",
+              "name_ar": "وَرَقيّات",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "the-art-station--exhibition-hamad-and-the-pirates-from-5-dec",
+              "name_en": "Exhibition: Hamad and the Pirates (from 5 Dec)",
+              "name_ar": "معرض: حمد والقراصنة",
+              "type": "experience",
+              "available_from": "2026-12-05",
+              "available_to": null
+            },
+            {
+              "id": "the-art-station--exhibition-mohammed-jaber-al-ansari",
+              "name_en": "Exhibition: Mohammed Jaber Al Ansari",
+              "name_ar": "معرض: محمد جابر الأنصاري: قراءات بصرية معاصرة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "barahat-al-qaysariyyah",
+          "name_en": "Barahat Al Qaysariyyah",
+          "name_ar": "براحة القيصرية",
+          "places": [
+            {
+              "id": "barahat-al-qaysariyyah--traditional-food",
+              "name_en": "Traditional food",
+              "name_ar": "مأكولات شعبية",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "barahat-al-qaysariyyah--seahub",
+              "name_en": "Seahub",
+              "name_ar": "سي هاب",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--with-the-fries-x-klchr",
+              "name_en": "With the fries X Klchr",
+              "name_ar": "وذ ذا فرايز X كلچر",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--amaze",
+              "name_en": "Amaze",
+              "name_ar": "أميز",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--solros",
+              "name_en": "Solros",
+              "name_ar": "سولروس",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--chubbys",
+              "name_en": "Chubby's",
+              "name_ar": "چابيز",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--gate-12",
+              "name_en": "Gate 12",
+              "name_ar": "قيت ١٢",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--traditional-folklore",
+              "name_en": "Traditional Folklore",
+              "name_ar": "فنون شعبيّة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "barahat-al-qaysariyyah--ciao-sourdough-pizza",
+              "name_en": "Ciao Sourdough Pizza",
+              "name_ar": "تشاو ساوردو بيتزا",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--mad-cow",
+              "name_en": "Mad Cow",
+              "name_ar": "ماد كاو",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--stack-eatery",
+              "name_en": "Stack Eatery",
+              "name_ar": "ستاك",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--tikka-bu-saleh",
+              "name_en": "Tikka Bu Saleh",
+              "name_ar": "تكة بوصالح",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--buchis",
+              "name_en": "Buchi's",
+              "name_ar": "بوجيز",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-al-qaysariyyah--house-of-chapati",
+              "name_en": "House of Chapati",
+              "name_ar": "بيت الشباتي",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "barahat-fakhro",
+          "name_en": "Barahat Fakhro",
+          "name_ar": "براحة فخرو",
+          "places": [
+            {
+              "id": "barahat-fakhro--rich-patisserie",
+              "name_en": "Rich Patisserie",
+              "name_ar": "ريج باتيسري",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-fakhro--croccante",
+              "name_en": "Croccante",
+              "name_ar": "كروكانتي",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-fakhro--grumble",
+              "name_en": "Grumble",
+              "name_ar": "قرمبل",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-fakhro--jacks",
+              "name_en": "Jack's",
+              "name_ar": "جاكس",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-fakhro--shawarma-alfreej",
+              "name_en": "Shawarma Alfreej",
+              "name_ar": "شوارما الفريج",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-fakhro--pickl",
+              "name_en": "Pickl",
+              "name_ar": "بيكل",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "barahat-fakhro--500-degrees",
+              "name_en": "500 degrees",
+              "name_ar": "مطعم 500 درجة",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "barahat-fakhro--als",
+              "name_en": "Al's",
+              "name_ar": "ألز",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "barahat-fakhro--acoustic-garden",
+              "name_en": "Acoustic Garden",
+              "name_ar": "حديقة الأصوات",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "barahat-fakhro--musical-evenings",
+              "name_en": "Musical Evenings",
+              "name_ar": "أمسيات موسيقية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "barahat-fakhro--by-the-oven",
+              "name_en": "By the Oven",
+              "name_ar": "باي ذا أوفن",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-fakhro--five-degrees",
+              "name_en": "Five Degrees",
+              "name_ar": "فايف ديقريز",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-fakhro--big-chef",
+              "name_en": "Big Chef",
+              "name_ar": "مطعم الشيف الكبير",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-fakhro--tacod",
+              "name_en": "TACO'D",
+              "name_ar": "تاكو'د",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-fakhro--shawarminator",
+              "name_en": "Shawarminator",
+              "name_ar": "شوارمنيتر",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "barahat-fakhro--kshk",
+              "name_en": "Kshk",
+              "name_ar": "كشك",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "house-1063",
+          "name_en": "House 1063",
+          "name_ar": "بيت 1063",
+          "places": [
+            {
+              "id": "house-1063--madar-1-art-concept",
+              "name_en": "Madar 1 – Art Concept",
+              "name_ar": "مدار 1 – آرت كونسيبت",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-1424",
+          "name_en": "House 1424",
+          "name_ar": "بيت 1424",
+          "places": [
+            {
+              "id": "house-1424--monet-cafe",
+              "name_en": "Monet Café",
+              "name_ar": "كافيه مونيه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "house-1424--madar-2-albareh-art-space",
+              "name_en": "Madar 2 – Albareh Art Space",
+              "name_ar": "مدار 2 – مساحة البارح للفنون",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-160",
+          "name_en": "House 160",
+          "name_ar": "بيت 160",
+          "places": [
+            {
+              "id": "house-160--brew-and-bloom",
+              "name_en": "Brew and Bloom",
+              "name_ar": "برو اند بلوم",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-454",
+          "name_en": "House 454",
+          "name_ar": "بيت 454",
+          "places": [
+            {
+              "id": "house-454--the-archive",
+              "name_en": "The Archive",
+              "name_ar": "ذا آركايف",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-508",
+          "name_en": "House 508",
+          "name_ar": "بيت 508",
+          "places": [
+            {
+              "id": "house-508--bahrain-entrepreneurship-organization",
+              "name_en": "Bahrain Entrepreneurship Organization",
+              "name_ar": "المؤسسة البحرينية لريادة الأعمال",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-611",
+          "name_en": "House 611",
+          "name_ar": "بيت 611",
+          "places": [
+            {
+              "id": "house-611--snug-cafe",
+              "name_en": "Snug Café",
+              "name_ar": "كافيه سنق",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-647",
+          "name_en": "House 647",
+          "name_ar": "بيت 647",
+          "places": [
+            {
+              "id": "house-647--bait-al-bambara-by-bait-nasser",
+              "name_en": "Bait Al Bambara by Bait Nasser",
+              "name_ar": "بيت البمبرة باي بيت ناصر",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-76",
+          "name_en": "House 76",
+          "name_ar": "بيت 76",
+          "places": [
+            {
+              "id": "house-76--triny",
+              "name_en": "Triny",
+              "name_ar": "ترني",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "house-76--exhibition-asila",
+              "name_en": "Exhibition: Asila",
+              "name_ar": "معرض: أصيلة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-765",
+          "name_en": "House 765",
+          "name_ar": "بيت 765",
+          "places": [
+            {
+              "id": "house-765--tgs",
+              "name_en": "TGS",
+              "name_ar": "تي جي اس للقهوة",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-804",
+          "name_en": "House 804",
+          "name_ar": "بيت 804",
+          "places": [
+            {
+              "id": "house-804--higher-grounds",
+              "name_en": "Higher Grounds",
+              "name_ar": "هاير قراوندز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-843",
+          "name_en": "House 843",
+          "name_ar": "بيت 843",
+          "places": [
+            {
+              "id": "house-843--agaily-and-karak",
+              "name_en": "Agaily & Karak",
+              "name_ar": "عقيلي و كرك",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "house-843--too-bakery-and-bistro",
+              "name_en": "Too Bakery & Bistro",
+              "name_ar": "توو بيكري & بيسترو",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "house-86",
+          "name_en": "House 86",
+          "name_ar": "بيت 86",
+          "places": [
+            {
+              "id": "house-86--rue-catering-boutique",
+              "name_en": "Rue Catering Boutique",
+              "name_ar": "روو كيترنق بوتيك",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-busmait-house",
+          "name_en": "Al Busmait House",
+          "name_ar": "بيت البوسميط",
+          "places": [
+            {
+              "id": "al-busmait-house--aflo-cafe",
+              "name_en": "Aflo Café",
+              "name_ar": "قهوة أفلو",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-busmait-house--exhibition-kooheji-jewellery-house",
+              "name_en": "Exhibition: Kooheji Jewellery House",
+              "name_ar": "معرض: دار مجوهرات الكوهجي",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-namlaiti-house",
+          "name_en": "Al Namlaiti House",
+          "name_ar": "بيت النامليتي",
+          "places": [
+            {
+              "id": "al-namlaiti-house--art-jameel",
+              "name_en": "Art Jameel",
+              "name_ar": "مؤسسة فن جميل",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "jamsheer-house",
+          "name_en": "Jamsheer House",
+          "name_ar": "بيت جمشير",
+          "places": [
+            {
+              "id": "jamsheer-house--wander-by-nomad",
+              "name_en": "Wander by Nomad",
+              "name_ar": "واندر باي نوماد",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "maison-jamsheer",
+          "name_en": "Maison Jamsheer",
+          "name_ar": "بيت صالح جمشير",
+          "places": [
+            {
+              "id": "maison-jamsheer--sumosan",
+              "name_en": "Sumosan",
+              "name_ar": "سوموسان",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "maison-jamsheer--social-coffee-house",
+              "name_en": "Social Coffee House",
+              "name_ar": "سوشل كوفي هاوس",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "maison-jamsheer--nxt-pop-up-by-whj",
+              "name_en": "NXT pop up by whj",
+              "name_ar": "نكست لفل باي وهج",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "maison-jamsheer--exhibition-jewels-of-memory-26-31-dec",
+              "name_en": "Exhibition: Jewels of Memory (26-31 Dec)",
+              "name_ar": "معرض: حُليّ الذاكرة",
+              "type": "experience",
+              "available_from": "2026-12-26",
+              "available_to": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "bait-lamea",
+          "name_en": "Bait Lamea",
+          "name_ar": "بيت لامع",
+          "places": [
+            {
+              "id": "bait-lamea--cafe-chantilly",
+              "name_en": "Cafe Chantilly",
+              "name_ar": "كافيه شانتييه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "bait-lamea--musical-evenings",
+              "name_en": "Musical Evenings",
+              "name_ar": "أمسيات موسيقية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "bait-marassi",
+          "name_en": "Bait Marassi",
+          "name_ar": "بيت مراسي",
+          "places": [
+            {
+              "id": "bait-marassi--neighbors-deli",
+              "name_en": "Neighbors Deli",
+              "name_ar": "نيبورز ديلي",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "jiwan-al-zayani",
+          "name_en": "Jiwan Al Zayani",
+          "name_ar": "جيوان الزياني",
+          "places": [
+            {
+              "id": "jiwan-al-zayani--mkhawi-lail",
+              "name_en": "Mkhawi Lail",
+              "name_ar": "شاي مخاوي الليل",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "jiwan-al-zayani--oslo-cafe",
+              "name_en": "Oslo Café",
+              "name_ar": "اوسلو كافيه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "jiwan-al-zayani--candy-castle",
+              "name_en": "Candy Castle",
+              "name_ar": "كاندي كاسل",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "jiwan-al-zayani--tikka-ameen",
+              "name_en": "Tikka Ameen",
+              "name_ar": "تكة أمين",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "jiwan-al-zayani--alrifai",
+              "name_en": "AlRifai",
+              "name_ar": "الرفاعي",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "jiwan-al-zayani--passion-art-and-coffee",
+              "name_en": "Passion Art & Coffee",
+              "name_ar": "كافيه شغف الفن",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "jiwan-al-zayani--musical-evenings",
+              "name_en": "Musical Evenings",
+              "name_ar": "أمسيات موسيقية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "suq-al-qaysariyyah-garden",
+          "name_en": "Suq Al Qaysariyyah Garden",
+          "name_ar": "حديقة سوق القيصرية",
+          "places": [
+            {
+              "id": "suq-al-qaysariyyah-garden--memories-by-florencia",
+              "name_en": "Memories by Florencia",
+              "name_ar": "ذكريات مع فلورنسيا",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-treni",
+          "name_en": "Haneen Treni",
+          "name_ar": "حنين ترني",
+          "places": [
+            {
+              "id": "haneen-treni--exhibition-oud-shaping-arab-music",
+              "name_en": "Exhibition: Oud: Shaping Arab Music",
+              "name_ar": "معرض: العود: تاجُ الموسيقى العربيّة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "haneen-treni--oud-nights",
+              "name_en": "Oud Nights",
+              "name_ar": "أمسيات العود",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-raihan",
+          "name_en": "Haneen Raihan",
+          "name_ar": "حنين ريحان",
+          "places": [
+            {
+              "id": "haneen-raihan--exhibition-alsadu-society-kuwait",
+              "name_en": "Exhibition: AlSadu Society (Kuwait)",
+              "name_ar": "معرض: جمعية السدو | تعابير السدو المعاصرة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-sedra",
+          "name_en": "Haneen Sedra",
+          "name_ar": "حنين سدرة",
+          "places": [
+            {
+              "id": "haneen-sedra--whipped",
+              "name_en": "Whipped",
+              "name_ar": "ويبد",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "haneen-sedra--exhibition-haneen-sedra-artifacts",
+              "name_en": "Exhibition: Haneen Sedra Artifacts",
+              "name_ar": "معرض: مقتنيات حنين سدرة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-shoaibi",
+          "name_en": "Haneen Shoaibi",
+          "name_ar": "حنين شعيبي",
+          "places": [
+            {
+              "id": "haneen-shoaibi--naseef",
+              "name_en": "Naseef",
+              "name_ar": "نصيف",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-lowz",
+          "name_en": "Haneen Lowz",
+          "name_ar": "حنين لوز",
+          "places": [
+            {
+              "id": "haneen-lowz--haneen-by-my-cafe",
+              "name_en": "Haneen by My Café",
+              "name_ar": "حنين باي ماي كافيه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-nakhal",
+          "name_en": "Haneen Nakhal",
+          "name_ar": "حنين نخل",
+          "places": [
+            {
+              "id": "haneen-nakhal--crumbles",
+              "name_en": "Crumbles",
+              "name_ar": "كرمبلز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-wared",
+          "name_en": "Haneen Wared",
+          "name_ar": "حنين ورد",
+          "places": [
+            {
+              "id": "haneen-wared--mamushka",
+              "name_en": "Mamushka",
+              "name_ar": "ماموشكا",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "haneen-wared--exhibition-al-mahmood-legacy-of-pearls",
+              "name_en": "Exhibition: Al Mahmood: Legacy of Pearls",
+              "name_ar": "معرض: آل محمود: إرثٌ من لؤلؤ",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "haneen-yasmeen",
+          "name_en": "Haneen Yasmeen",
+          "name_ar": "حنين ياسمين",
+          "places": [
+            {
+              "id": "haneen-yasmeen--leaves",
+              "name_en": "Leaves",
+              "name_ar": "ليفز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "haneen-yasmeen--exhibition-bahraini-gold-rafie-jewellers",
+              "name_en": "Exhibition: Bahraini Gold: Rafie Jewellers",
+              "name_ar": "معرض: الذهبُ البحرينيّ: مجوهرات رفيع",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "design-district-block-215",
+          "name_en": "Design District - Block 215",
+          "name_ar": "حي التصميم - مجمع 215",
+          "places": [
+            {
+              "id": "design-district-block-215--roast-and-snatch-a-matcha",
+              "name_en": "Roast & Snatch a Matcha",
+              "name_ar": "روست & سناتش ماتشا",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "design-district-block-215--quill",
+              "name_en": "Quill",
+              "name_ar": "كويل",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "design-district-block-215--pearling-path-gift-shop",
+              "name_en": "Pearling Path Gift Shop",
+              "name_ar": "متجر هدايا مسار اللؤلؤ",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "design-district-block-215--muharraq-city-of-design",
+              "name_en": "Muharraq: City of Design",
+              "name_ar": "المحرّق: مدينة التصميم",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "design-district-block-215--exhibition-muharraq-architectural-evolution",
+              "name_en": "Exhibition: Muharraq: Architectural Evolution",
+              "name_ar": "معرض: المحرّق: تطوّر العمارة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "design-district-block-215--exhibition-bahraini-print-archive",
+              "name_en": "Exhibition: Bahraini Print Archive",
+              "name_ar": "معرض: أرشيف المطبوعات البحرينيّة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "dar-al-muharraq",
+          "name_en": "Dar Al Muharraq",
+          "name_ar": "دار المحرّق",
+          "places": [
+            {
+              "id": "dar-al-muharraq--traditional-folklore",
+              "name_en": "Traditional Folklore",
+              "name_ar": "فنون شعبيّة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "dar-amana",
+          "name_en": "Dar Amana",
+          "name_ar": "دار أَمَنة",
+          "places": [
+            {
+              "id": "dar-amana--lalabella-pop-up-cafe",
+              "name_en": "LalaBella Pop Up Café",
+              "name_ar": "مقهى لالابيلا",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "dar-amana--amana-studio",
+              "name_en": "Amana Studio",
+              "name_ar": "استوديو أمنة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "dar-jina",
+          "name_en": "Dar Jina",
+          "name_ar": "دار جناع",
+          "places": [
+            {
+              "id": "dar-jina--exhibition-city-of-music",
+              "name_en": "Exhibition: City of Music",
+              "name_ar": "معرض: مدينة الدّور",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "suq-al-qaysariyyah",
+          "name_en": "Suq Al Qaysariyyah",
+          "name_ar": "سوق القيصرية",
+          "places": [
+            {
+              "id": "suq-al-qaysariyyah--973-artisanat-creative-entrepreneurs",
+              "name_en": "973 Artisanat Creative Entrepreneurs",
+              "name_ar": "973 أرتيزانا الرائد المبدع",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "suq-al-qaysariyyah--wool-house",
+              "name_en": "Wool House",
+              "name_ar": "بيت الأصواف",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "suq-al-qaysariyyah--dari",
+              "name_en": "Dari",
+              "name_ar": "داري",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "suq-al-qaysariyyah--sophia-bookstore",
+              "name_en": "Sophia Bookstore",
+              "name_ar": "مكتبة صوفيا",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "suq-al-qaysariyyah--post-office",
+              "name_en": "Post Office",
+              "name_ar": "دائرة البريد",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "suq-al-qaysariyyah--alzurki-stores",
+              "name_en": "Alzurki Stores",
+              "name_ar": "محلات الزرقي",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "road-1519",
+          "name_en": "Road 1519",
+          "name_ar": "طريق 1519",
+          "places": [
+            {
+              "id": "road-1519--fatto",
+              "name_en": "Fatto",
+              "name_ar": "فاتو",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "amarat-363",
+          "name_en": "Amarat 363",
+          "name_ar": "عمارة 363",
+          "places": [
+            {
+              "id": "amarat-363--chweiha",
+              "name_en": "Chweiha",
+              "name_ar": "چويهه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-363--in-common",
+              "name_en": "In Common",
+              "name_ar": "إن كومن",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-363--tasjeelat",
+              "name_en": "Tasjeelat",
+              "name_ar": "تسجيلات",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-363--archive-1819-x-thak-al-bait",
+              "name_en": "Archive 1819 x Thak Al Bait",
+              "name_ar": "أرشيف 1819 x ذاك البيت",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-363--khalid-antique",
+              "name_en": "Khalid Antique",
+              "name_ar": "خالد أنتيك",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-363--island-vintage",
+              "name_en": "Island Vintage",
+              "name_ar": "آيلاند فينتج: المجلس",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-363--carpet-souq",
+              "name_en": "Carpet Souq",
+              "name_ar": "سوق الزل",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "amarat-al-khater",
+          "name_en": "Amarat Al Khater",
+          "name_ar": "عمارة الخاطر",
+          "places": [
+            {
+              "id": "amarat-al-khater--maqam-special-music-evenings",
+              "name_en": "Maqam: Special Music Evenings",
+              "name_ar": "مقام: أمسيات موسيقية حصرية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "amarat-abdullah-al-mannai",
+          "name_en": "Amarat Abdullah Al Mannai",
+          "name_ar": "عمارة عبدالله المناعي",
+          "places": [
+            {
+              "id": "amarat-abdullah-al-mannai--the-matcha-bar",
+              "name_en": "The Matcha Bar",
+              "name_ar": "ذا ماتشا بار",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-abdullah-al-mannai--otw",
+              "name_en": "OTW",
+              "name_ar": "او تي دابل يو",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-abdullah-al-mannai--common-grounds",
+              "name_en": "Common Grounds",
+              "name_ar": "كومن قراوندز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-abdullah-al-mannai--love-churros",
+              "name_en": "Love Churros",
+              "name_ar": "لوف تشوروز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-abdullah-al-mannai--chin-chin",
+              "name_en": "Chin Chin",
+              "name_ar": "تشن تشن",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amarat-abdullah-al-mannai--exhibition-abdullah-bin-khalifa-al-mannai",
+              "name_en": "Exhibition: Abdullah bin Khalifa Al Mannai",
+              "name_ar": "معرض: عبدالله بن خليفة المناعي",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-hala-building",
+          "name_en": "Al Hala Building",
+          "name_ar": "مبنى الحالة",
+          "places": [
+            {
+              "id": "al-hala-building--pearling-waters",
+              "name_en": "Pearling Waters",
+              "name_ar": "بيرلنق واترز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-hala-building--scoop-creamery",
+              "name_en": "Scoop Creamery",
+              "name_ar": "سكوب كريمري",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-hala-building--pro",
+              "name_en": "PRO.",
+              "name_ar": "برو.",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-hala-building--celine-pottery",
+              "name_en": "Celine Pottery",
+              "name_ar": "سيلين للفخار",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-hala-building--forat",
+              "name_en": "Forat",
+              "name_ar": "جاليري فرات",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-hala-building--il-dino",
+              "name_en": "Il Dino",
+              "name_ar": "Il Dino",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-hala-building--artology",
+              "name_en": "Artology",
+              "name_ar": "ارتيولوجي",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "muharraq-souq-building",
+          "name_en": "Muharraq Souq Building",
+          "name_ar": "مبنى سوق المحرّق",
+          "places": [
+            {
+              "id": "muharraq-souq-building--are-we-awake",
+              "name_en": "Are We Awake",
+              "name_ar": "آر وي اويك",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "muharraq-souq-building--food-lab",
+              "name_en": "Food Lab",
+              "name_ar": "فود لاب",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "muharraq-souq-building--the-matcha-space",
+              "name_en": "The Matcha Space",
+              "name_ar": "ذا ماتشا سبيس",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "muharraq-souq-building--peme",
+              "name_en": "Pemë",
+              "name_ar": "بيم",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "muharraq-souq-building--showaiter-delights",
+              "name_en": "Showaiter Delights",
+              "name_ar": "شويطر ديلايتس",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "muharraq-souq-building--mawzoon",
+              "name_en": "Mawzoon",
+              "name_ar": "مَوزون",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "muharraq-souq-building--sawghat-ain-al-bahrain",
+              "name_en": "Sawghat Ain Al Bahrain",
+              "name_ar": "صوغة عين البحرين",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "muharraq-souq-building--decoupage-art-center",
+              "name_en": "Decoupage Art Center",
+              "name_ar": "مركز الديكوباج للفنون",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-kooheji-majlis",
+          "name_en": "Al Kooheji Majlis",
+          "name_ar": "مجلس الكوهجي",
+          "places": [
+            {
+              "id": "al-kooheji-majlis--668-cafe",
+              "name_en": "668 Cafe",
+              "name_ar": "مقهى 668",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "block-213",
+          "name_en": "Block 213",
+          "name_ar": "مجمع 213",
+          "places": [
+            {
+              "id": "block-213--from-shore-to-city",
+              "name_en": "From Shore to City",
+              "name_ar": "بين الساحل والمدينة",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "block-216",
+          "name_en": "Block 216",
+          "name_ar": "مجمع 216",
+          "places": [
+            {
+              "id": "block-216--kababi",
+              "name_en": "Kababi",
+              "name_ar": "كبابي",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "block-216--office-of-tiny-joys",
+              "name_en": "Office of Tiny Joys",
+              "name_ar": "مكتب تعديل المزاج",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "block-216--womens-traditional-folklore",
+              "name_en": "Women's Traditional Folklore",
+              "name_ar": "فنون شعبيّة نسائية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "siyadi-shops",
+          "name_en": "Siyadi Shops",
+          "name_ar": "محلات سيادي",
+          "places": [
+            {
+              "id": "siyadi-shops--finjan",
+              "name_en": "Finjan",
+              "name_ar": "فنجان",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "siyadi-shops--nagwa",
+              "name_en": "Nagwa",
+              "name_ar": "نقوة",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "siyadi-shops--old-school-cafe",
+              "name_en": "Old School Café",
+              "name_ar": "اولد سكول كافيه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "siyadi-shops--arabulous",
+              "name_en": "ARABULOUS",
+              "name_ar": "ارابيولوس",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "siyadi-shops--achar-it",
+              "name_en": "Achar it",
+              "name_ar": "آچار إت",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "siyadi-shops--east-port-roasters",
+              "name_en": "East Port Roasters",
+              "name_ar": "محمصة إيست بورت",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pearling-path-venues",
+      "name_en": "Pearling Path Venues",
+      "name_ar": "مواقع مسار اللؤلؤ",
+      "locations": [
+        {
+          "id": "al-ghus-house",
+          "name_en": "Al Ghus House",
+          "name_ar": "بيت الغوص",
+          "places": [
+            {
+              "id": "al-ghus-house--oyster-shucking",
+              "name_en": "Oyster Shucking",
+              "name_ar": "تفليق المحار",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "badr-ghulum-and-turabi-houses",
+          "name_en": "Badr Ghulum and Turabi Houses",
+          "name_ar": "بيت بدر غلوم و بيت ترابي",
+          "places": [
+            {
+              "id": "badr-ghulum-and-turabi-houses--terrace-by-terra-tea",
+              "name_en": "Terrace by Terra Tea",
+              "name_ar": "تيراس باي تيرا تي",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "badr-ghulum-and-turabi-houses--exhibition-ali-abdulla-khalifa-between-rhymes",
+              "name_en": "Exhibition: Ali Abdulla Khalifa: Between Rhymes",
+              "name_ar": "معرض: علي عبدالله خليفة: بينَ قافِيةٍ وأُخرى",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "fakhro-house",
+          "name_en": "Fakhro House",
+          "name_ar": "بيت فخرو",
+          "places": [
+            {
+              "id": "fakhro-house--oz",
+              "name_en": "OZ",
+              "name_ar": "أوز كافيه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "fakhro-house--exhibition-ya-maal-ishaq-madan",
+              "name_en": "Exhibition: Ya Maal - Ishaq Madan",
+              "name_ar": "معرض: يا مال - إسحاق مدن",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "fakhro-house--exhibition-fragments-of-muharraq",
+              "name_en": "Exhibition: Fragments of Muharraq",
+              "name_ar": "معرض: لُقى المحرّق: التجارة والتبادل",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "fakhro-house--the-young-archaeologist",
+              "name_en": "The Young Archaeologist",
+              "name_ar": "الآثاري الصغير",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "murad-house",
+          "name_en": "Murad House",
+          "name_ar": "بيت مراد",
+          "places": [
+            {
+              "id": "murad-house--bait-al-habiba-by-biba",
+              "name_en": "Bait Al Habiba by Biba",
+              "name_ar": "بيت الحبيبة من بيبا",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "amart-ali-rashed-fakhro-i",
+          "name_en": "Amart Ali Rashed Fakhro (I)",
+          "name_ar": "عمارة علي راشد فخرو (I)",
+          "places": [
+            {
+              "id": "amart-ali-rashed-fakhro-i--dlish",
+              "name_en": "D'lish",
+              "name_ar": "دلش",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--abdulqader-ahmed",
+              "name_en": "Abdulqader Ahmed",
+              "name_ar": "عبدالقادر أحمد",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--kheyooot",
+              "name_en": "Kheyooot",
+              "name_ar": "خيوط",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--mazj",
+              "name_en": "Mazj",
+              "name_ar": "مزج",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--laces",
+              "name_en": "Laces",
+              "name_ar": "ليسز",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--the-emblem-club",
+              "name_en": "The Emblem Club",
+              "name_ar": "ذا امبلم كلوب",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--palm",
+              "name_en": "Palm",
+              "name_ar": "بالم",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--oxtobr",
+              "name_en": "OXTOBR",
+              "name_ar": "اوكستوبر",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--telas-line",
+              "name_en": "Telas Line",
+              "name_ar": "تيلاس لاين",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--casual",
+              "name_en": "Casual",
+              "name_ar": "كاجول",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--kolaj",
+              "name_en": "Kolaj",
+              "name_ar": "كولاج",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--memaraki",
+              "name_en": "Memaraki",
+              "name_ar": "ميميراكي",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--incconcept",
+              "name_en": "Incconcept",
+              "name_ar": "انج كونسبت",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--ta-marbouta",
+              "name_en": "Ta Marbouta",
+              "name_ar": "تاء مربوطة",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--lalla-eman",
+              "name_en": "Lalla Eman",
+              "name_ar": "Lalla Eman",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--palm-heart",
+              "name_en": "Palm Heart",
+              "name_ar": "بالم هارت",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-i--nadat",
+              "name_en": "NadaT",
+              "name_ar": "ندات",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "amart-ali-rashed-fakhro-ii",
+          "name_en": "Amart Ali Rashed Fakhro (II)",
+          "name_ar": "عمارة علي راشد فخرو (II)",
+          "places": [
+            {
+              "id": "amart-ali-rashed-fakhro-ii--glo-cafe",
+              "name_en": "Glo Café",
+              "name_ar": "جلو كافيه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "amart-ali-rashed-fakhro-ii--exhibition-lukasz-palczynski-and-bahraini-danish",
+              "name_en": "Exhibition: Lukasz Palczynski and Bahraini-Danish",
+              "name_ar": "معرض: ووكاش بالتشينسكي وبحريني-دينش",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "qalat-bu-mahir",
+          "name_en": "Qal'at Bu Mahir",
+          "name_ar": "قلعة بو ماهر",
+          "places": [
+            {
+              "id": "qalat-bu-mahir--yabany-house-restaurant",
+              "name_en": "Yabany House Restaurant",
+              "name_ar": "مطعم البيت الياباني",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "qalat-bu-mahir--c-by-the-port",
+              "name_en": "C by the Port",
+              "name_ar": "سي باي ذا بورت",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "qalat-bu-mahir--musical-evenings",
+              "name_en": "Musical Evenings",
+              "name_ar": "أمسيات موسيقية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "qalat-bu-mahir--oyster-shucking",
+              "name_en": "Oyster Shucking",
+              "name_ar": "تفليق المحار",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "qalat-bu-mahir--caesr",
+              "name_en": "CAESR",
+              "name_ar": "سيزر",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "pearl-museum-siyadi-majlis",
+          "name_en": "Pearl Museum - Siyadi Majlis",
+          "name_ar": "متحف اللؤلؤ - مجلس سيادي",
+          "places": [
+            {
+              "id": "pearl-museum-siyadi-majlis--mattar-giftshop",
+              "name_en": "MATTAR Giftshop",
+              "name_ar": "متجر دار مطر",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "pearling-path-visitor-centre",
+          "name_en": "Pearling Path Visitor Centre",
+          "name_ar": "مركز زوار مسار اللؤلؤ",
+          "places": [
+            {
+              "id": "pearling-path-visitor-centre--mess-canteen",
+              "name_en": "Mess Canteen",
+              "name_ar": "مس كانتين",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--kayak-pure-magic",
+              "name_en": "Kayak Pure Magic",
+              "name_ar": "سحر الكاياك الخالص",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--jubnia-box",
+              "name_en": "Jubnia Box",
+              "name_ar": "جبنية",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--vanilla-bakehouse-cafe",
+              "name_en": "Vanilla Bakehouse Café",
+              "name_ar": "فانيلا",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--blends",
+              "name_en": "Blends",
+              "name_ar": "بلندز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--basta-23",
+              "name_en": "Basta 23",
+              "name_ar": "بسطة 23",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--raie-alchai",
+              "name_en": "Raie Alchai",
+              "name_ar": "راعي الجاي",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--etc-cafe",
+              "name_en": "ETC Café",
+              "name_ar": "اي تي سي كافيه",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--waltons-confectionery",
+              "name_en": "Waltons Confectionery",
+              "name_ar": "والتنز كنفكشنري",
+              "type": "food",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--kynd",
+              "name_en": "Kynd",
+              "name_ar": "كايند",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--green-bar",
+              "name_en": "Green Bar",
+              "name_ar": "جرين بار",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--spiriti-felici",
+              "name_en": "Spiriti Felici",
+              "name_ar": "سبيريتي فيليتشي",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--hanger",
+              "name_en": "Hanger",
+              "name_ar": "هنقر",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--jeejewels",
+              "name_en": "jeejewels",
+              "name_ar": "جيجولز",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--rmli",
+              "name_en": "Rmli",
+              "name_ar": "رملي",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--faience",
+              "name_en": "Faience",
+              "name_ar": "فايِنس",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--rig",
+              "name_en": "Rig",
+              "name_ar": "ريق",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--kensho",
+              "name_en": "Kensho",
+              "name_ar": "كنشو",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--nisreen-stones",
+              "name_en": "Nisreen Stones",
+              "name_ar": "نسرين ستون",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--chakolab",
+              "name_en": "Chakolab",
+              "name_ar": "شاكولاب",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--seasonal-finds",
+              "name_en": "Seasonal Finds",
+              "name_ar": "سيزونال فايندز",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--woven-by-mrw",
+              "name_en": "Woven by Mrw",
+              "name_ar": "وُوفن باي مروه",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--agarwood",
+              "name_en": "Agarwood",
+              "name_ar": "اغاروود",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--quill-by-quby",
+              "name_en": "Quill by Quby",
+              "name_ar": "كويل باي كيوبي",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--coco-and-co",
+              "name_en": "Coco & Co",
+              "name_ar": "كوكو & كو",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--rover-fragrance",
+              "name_en": "Rover Fragrance",
+              "name_ar": "روفر",
+              "type": "store",
+              "available_from": "2026-12-01",
+              "available_to": "2026-12-15"
+            },
+            {
+              "id": "pearling-path-visitor-centre--hayaat",
+              "name_en": "Hayaat",
+              "name_ar": "حياة",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--exhibition-a-history-of-pearls",
+              "name_en": "Exhibition: A History of Pearls",
+              "name_ar": "معرض: اللؤلؤ عبر الزمن",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--childrens-creative-zone",
+              "name_en": "Children's Creative Zone",
+              "name_ar": "مساحة الأطفال الإبداعية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "pearling-path-visitor-centre--creme",
+              "name_en": "Crème",
+              "name_ar": "كريم",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--monster-cookies",
+              "name_en": "Monster cookies",
+              "name_ar": "مونستر كوكيز",
+              "type": "food",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--luluoro",
+              "name_en": "LuluOro",
+              "name_ar": "لولو أورو",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--shaula",
+              "name_en": "Shaula",
+              "name_ar": "شولا",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--tuqa",
+              "name_en": "Tuqa",
+              "name_ar": "تُقى",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--zen-stationary",
+              "name_en": "Zen Stationary",
+              "name_ar": "قرطاسية زن",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--sherie-boutik",
+              "name_en": "Sherie Boutik",
+              "name_ar": "شيري بوتيك",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--soy",
+              "name_en": "SOY",
+              "name_ar": "صوي",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--adeem",
+              "name_en": "Adeem",
+              "name_ar": "أدِيـم",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--la-vie-parfait",
+              "name_en": "La Vie Parfait",
+              "name_ar": "لا في بارفيه",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            },
+            {
+              "id": "pearling-path-visitor-centre--a97ab",
+              "name_en": "A97AB",
+              "name_ar": "أصحاب",
+              "type": "store",
+              "available_from": "2026-12-16",
+              "available_to": "2026-12-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shaikh-ebrahim-center",
+      "name_en": "Shaikh Ebrahim Center",
+      "name_ar": "مركز الشيخ إبراهيم",
+      "locations": [
+        {
+          "id": "al-kurar-house",
+          "name_en": "Al Kurar House",
+          "name_ar": "بيت الكورار",
+          "places": [
+            {
+              "id": "al-kurar-house--exhibition-the-muse-ghada-khunji",
+              "name_en": "Exhibition: THE MUSE - Ghada Khunji",
+              "name_ar": "معرض: المُلهمة - غادة خنجي",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "memory-of-the-place-bin-matar-house",
+          "name_en": "Memory of the Place - Bin Matar House",
+          "name_ar": "ذاكرة المكان - عمارة بن مطر",
+          "places": [
+            {
+              "id": "memory-of-the-place-bin-matar-house--exhibition-between-memory-and-matter-zahrah-al-ghamdi",
+              "name_en": "Exhibition: Between Memory and Matter - Zahrah Al Ghamdi",
+              "name_ar": "معرض: بين الذاكرة والمادة - زهرة الغامدي",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "mohammed-bin-faris-music-hall",
+          "name_en": "Mohammed bin Faris Music Hall",
+          "name_ar": "قاعة محمد بن فارس",
+          "places": [
+            {
+              "id": "mohammed-bin-faris-music-hall--traditional-folklore-every-thursday",
+              "name_en": "Traditional Folklore (every Thursday)",
+              "name_ar": "فنون شعبيّة (كل خميس)",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "public-squares",
+      "name_en": "Public Squares",
+      "name_ar": "الساحات العامة",
+      "locations": [
+        {
+          "id": "al-dana-square-1",
+          "name_en": "Al Dana Square (1)",
+          "name_ar": "ساحة الدانة",
+          "places": [
+            {
+              "id": "al-dana-square-1--integrale",
+              "name_en": "Integrale",
+              "name_ar": "انتقرالي",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-fareeda-square-2",
+          "name_en": "Al Fareeda Square (2)",
+          "name_ar": "ساحة الفريدة",
+          "places": [
+            {
+              "id": "al-fareeda-square-2--musical-evenings",
+              "name_en": "Musical Evenings",
+              "name_ar": "أمسيات موسيقية",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-khashn-square-4",
+          "name_en": "Al Khashn Square (4)",
+          "name_ar": "ساحة الخشن",
+          "places": [
+            {
+              "id": "al-khashn-square-4--dar-sara",
+              "name_en": "Dar Sara",
+              "name_ar": "دار سارة",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-gulwa-square-5",
+          "name_en": "Al Gulwa Square (5)",
+          "name_ar": "ساحة القولوة",
+          "places": [
+            {
+              "id": "al-gulwa-square-5--exhibition-ya-maal-ishaq-madan",
+              "name_en": "Exhibition: Ya Maal - Ishaq Madan",
+              "name_ar": "معرض: يا مال - إسحاق مدن",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-majhula-square-11",
+          "name_en": "Al Majhula Square (11)",
+          "name_ar": "ساحة المجهولة",
+          "places": [
+            {
+              "id": "al-majhula-square-11--exhibition-ya-maal-ishaq-madan",
+              "name_en": "Exhibition: Ya Maal - Ishaq Madan",
+              "name_ar": "معرض: يا مال - إسحاق مدن",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-jiwan-square-16",
+          "name_en": "Al Jiwan Square (16)",
+          "name_ar": "ساحة الجيوان",
+          "places": [
+            {
+              "id": "al-jiwan-square-16--romeos",
+              "name_en": "Romeo's",
+              "name_ar": "روميوز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "al-naem-square-17",
+          "name_en": "Al Na'em Square (17)",
+          "name_ar": "ساحة الناعم",
+          "places": [
+            {
+              "id": "al-naem-square-17--exhibition-ya-maal-ishaq-madan",
+              "name_en": "Exhibition: Ya Maal - Ishaq Madan",
+              "name_ar": "معرض: يا مال - إسحاق مدن",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roads",
+      "name_en": "Roads",
+      "name_ar": "الشوارع",
+      "locations": [
+        {
+          "id": "al-tujjar-avenue",
+          "name_en": "Al Tujjar Avenue",
+          "name_ar": "شارع التجار",
+          "places": [
+            {
+              "id": "al-tujjar-avenue--ogs-donuts",
+              "name_en": "OG's Donuts",
+              "name_ar": "اوجيز دونت",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-tujjar-avenue--creamy-ribbons",
+              "name_en": "Creamy Ribbons",
+              "name_ar": "كريمي ريبونز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "al-tujjar-avenue--exhibition-muharraq-modern-bookshop",
+              "name_en": "Exhibition: Muharraq Modern Bookshop",
+              "name_ar": "معرض: المكتبة العصريّة بالمحرّق",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "road-1557",
+          "name_en": "Road 1557",
+          "name_ar": "شارع 1557",
+          "places": [
+            {
+              "id": "road-1557--hajes",
+              "name_en": "Hajes",
+              "name_ar": "هاجس",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1557--razza",
+              "name_en": "Razza",
+              "name_ar": "رزه",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1557--oud-elhind",
+              "name_en": "Oud Elhind",
+              "name_ar": "عود الهند",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1557--mesabeeh-albahrain",
+              "name_en": "Mesabeeh Albahrain",
+              "name_ar": "مسابيح البحرين",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1557--gentle-wood",
+              "name_en": "Gentle Wood",
+              "name_ar": "جنتل وود",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "road-931",
+          "name_en": "Road 931",
+          "name_ar": "شارع 931",
+          "places": [
+            {
+              "id": "road-931--national-library",
+              "name_en": "National Library",
+              "name_ar": "المكتبة الوطنية",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-931--dar-alamamra",
+              "name_en": "Dar Alamamra",
+              "name_ar": "دار العمامرة",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "sh-abdulla-avenue",
+          "name_en": "Sh Abdulla Avenue",
+          "name_ar": "شارع الشيخ عبدالله",
+          "places": [
+            {
+              "id": "sh-abdulla-avenue--deem-tea",
+              "name_en": "Deem Tea",
+              "name_ar": "دييم",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--khabbaz-alfareej",
+              "name_en": "Khabbaz Alfareej",
+              "name_ar": "خباز الفريج",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--lulwa-al-amin",
+              "name_en": "Lulwa Al Amin",
+              "name_ar": "لولوة الأمين",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--qannati-objet-dart",
+              "name_en": "Qannati Objet d'Art",
+              "name_ar": "دار كناتي للساعات",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--from-the-archive",
+              "name_en": "From The Archive",
+              "name_ar": "فروم ذا ارشيف",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--eighty20",
+              "name_en": "EIGHTY20",
+              "name_ar": "ثمانين20",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--al-jiwan-jewellery",
+              "name_en": "Al Jiwan Jewellery",
+              "name_ar": "مجوهرات الجيوان",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--almannai-jewellery",
+              "name_en": "AlMannai Jewellery",
+              "name_ar": "مجوهرات المناعي",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--danat-bahrain-institute-for-pearls-and-gemstones",
+              "name_en": "DANAT (Bahrain Institute for Pearls & Gemstones)",
+              "name_ar": "معهد البحرين للؤلؤ والأحجار الكريمة (دانات)",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--mouj-jewellery",
+              "name_en": "Mouj Jewellery",
+              "name_ar": "مجوهرات موج",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--amal-al-majed-jewellery",
+              "name_en": "Amal Al Majed Jewellery",
+              "name_ar": "مجوهرات أمل الماجد",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--junaid-1910",
+              "name_en": "Junaid 1910",
+              "name_ar": "جنيد 1910",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--mazad-x-muharraq-nights",
+              "name_en": "MAZAD X Muharraq Nights",
+              "name_ar": "مزاد X ليالي المحرق",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--annada",
+              "name_en": "Annada",
+              "name_ar": "الندى",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdulla-avenue--amina-gallery",
+              "name_en": "Amina Gallery",
+              "name_ar": "أمينة جاليري",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "sh-abdullah-bin-hamad-avenue",
+          "name_en": "Sh Abdullah Bin Hamad Avenue",
+          "name_ar": "شارع الشيخ عبدالله بن حمد",
+          "places": [
+            {
+              "id": "sh-abdullah-bin-hamad-avenue--phoamd",
+              "name_en": "Phoamd",
+              "name_ar": "فومد",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdullah-bin-hamad-avenue--al-haif-cafe",
+              "name_en": "Al Haif Café",
+              "name_ar": "قهوة الهيف",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdullah-bin-hamad-avenue--qalam-design-studio",
+              "name_en": "Qalam Design Studio",
+              "name_ar": "قلم ديزاين ستوديو",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "sh-abdullah-bin-hamad-avenue--lynx",
+              "name_en": "Lynx",
+              "name_ar": "لنكس",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "bu-mahir-avenue",
+          "name_en": "Bu Mahir Avenue",
+          "name_ar": "شارع بو ماهر",
+          "places": [
+            {
+              "id": "bu-mahir-avenue--heritage",
+              "name_en": "Heritage",
+              "name_ar": "هرتج",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "bu-mahir-avenue--netaj",
+              "name_en": "Netaj",
+              "name_ar": "نتاج",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "road-1625",
+          "name_en": "Road 1625",
+          "name_ar": "طريق 1625",
+          "places": [
+            {
+              "id": "road-1625--molt-cookies",
+              "name_en": "Molt Cookies",
+              "name_ar": "مولت كوكيز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1625--mezzah-platters",
+              "name_en": "Mezzah Platters",
+              "name_ar": "مزّه بلاترز",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1625--kumo",
+              "name_en": "Kumo",
+              "name_ar": "كومو",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        },
+        {
+          "id": "road-1626",
+          "name_en": "Road 1626",
+          "name_ar": "طريق 1626",
+          "places": [
+            {
+              "id": "road-1626--hail-house-x-berry-tempted",
+              "name_en": "Hail House X Berry Tempted",
+              "name_ar": "هيل هاوس X بيري تمبتد",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1626--throwback",
+              "name_en": "Throwback",
+              "name_ar": "ثروباك",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "road-1626--showaiter-delights",
+              "name_en": "Showaiter Delights",
+              "name_ar": "شويطر ديلايتس",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-places",
+      "name_en": "Other Places",
+      "name_ar": "مواقع أخرى",
+      "locations": [
+        {
+          "id": "bahrain-national-museum",
+          "name_en": "Bahrain National Museum",
+          "name_ar": "متحف البحرين الوطني",
+          "places": [
+            {
+              "id": "bahrain-national-museum--darseen-cafe",
+              "name_en": "Darseen Café",
+              "name_ar": "دارسين كافيه",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "bahrain-national-museum--exhibition-isa-al-kabeer",
+              "name_en": "Exhibition: Isa Al Kabeer",
+              "name_ar": "معرض: صاحب العظمة عيسى الكبير: حاكم البحرين وتوابعها",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

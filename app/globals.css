@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* Design tokens from "Muharraq Nights 2026 Design.md". Flat: no shadows anywhere. */
+@theme {
+  --color-blue: #324bb2;
+  --color-ink: #324bb2;
+  --color-red: #e12226;
+  --color-cream: #f9f1e4;
+  --color-paper: #fffaf2;
+  --color-line: #e6dac4;
+
+  --font-sans: "DIN Arabic", var(--font-plex), system-ui, sans-serif;
+
+  --radius-card: 12px;
+  --radius-chip: 9px;
+}
+
+@layer base {
+  html {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    font-size: 16px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-red);
+    outline-offset: 2px;
+  }
+}
+
+@utility border-thin {
+  border-width: 1.5px;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Tick animation: the box pops and the check mark draws itself. */
+@keyframes tick-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+@keyframes tick-draw {
+  from { stroke-dashoffset: 24; }
+  to { stroke-dashoffset: 0; }
+}
+.tick-anim {
+  animation: tick-pop 260ms ease-out;
+}
+.tick-anim path {
+  stroke-dasharray: 24;
+  animation: tick-draw 260ms ease-out 60ms both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tick-anim,
+  .tick-anim path {
+    animation: none;
+  }
+}
+
+/* Set by the inline script in layout.tsx while switching a static (Arabic) page to English. */
+html[data-lang-pending] body {
+  visibility: hidden;
+}
