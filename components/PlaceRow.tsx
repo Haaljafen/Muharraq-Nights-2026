@@ -5,6 +5,7 @@ import { setTickDate } from "@/lib/ticks";
 import type { Place } from "@/lib/types";
 
 const FESTIVAL_START = "2026-12-01";
+const FESTIVAL_END = "2026-12-30";
 
 export function Checkbox({ checked, animate }: Readonly<{ checked: boolean; animate: boolean }>) {
   return (
@@ -136,7 +137,7 @@ export function PlaceRow({ place, lang, t, today, visitedAt, justTicked, showLoc
                 aria-label={`${t.editVisitDate}: ${place[`name_${lang}`]}`}
                 value={visitedDay}
                 min={FESTIVAL_START}
-                max={today}
+                max={today < FESTIVAL_END ? today : FESTIVAL_END}
                 onChange={(e) => e.target.value && setTickDate(place.id, e.target.value)}
                 onClick={(e) => {
                   try {
