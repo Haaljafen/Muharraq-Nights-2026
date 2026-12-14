@@ -129,7 +129,7 @@ export default function TickList({ places, buildToday }: Readonly<Props>) {
   })();
 
   const filtersActive = searching || category !== null || type !== null || show !== "all";
-  const allLocationIds = groups.flatMap((g) => g.locations.map((l) => l.id));
+  const allLocationIds = groups.flatMap((g) => g.locations.filter((l) => l.en).map((l) => l.id));
   const allOpen = allLocationIds.length > 0 && allLocationIds.every((id) => open.has(id));
 
   const onToggle = (id: string) => {
@@ -346,6 +346,24 @@ export default function TickList({ places, buildToday }: Readonly<Props>) {
                 </h3>
                 <div className="space-y-2">
                   {g.locations.map((l) => {
+                    if (!l.en) {
+                      // No location: list the places directly, with no header to open or close.
+                      return (
+                        <ul key={l.id} className="divide-y divide-line overflow-hidden rounded-card border-thin border-line bg-paper">
+                          {l.places.map((p) => (
+                            <li key={p.id}>
+                              <PlaceRow
+                                place={p}
+                                visitedAt={loaded ? ticks[p.id] : undefined}
+                                justTicked={justTicked === p.id}
+                                showLocation={false}
+                                {...rowProps}
+                              />
+                            </li>
+                          ))}
+                        </ul>
+                      );
+                    }
                     const isOpen = open.has(l.id);
                     const done = loaded ? l.places.filter((p) => ticks[p.id]).length : 0;
                     const panelId = `loc-${l.id}`;

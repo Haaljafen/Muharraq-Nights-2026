@@ -63,8 +63,11 @@ export function validatePlaces(data: unknown): { errors: string[]; warnings: str
       if (!isObj(l)) return errors.push(`${lw}: must be an object`);
       checkKeys(l, lw, ["id", "name_en", "name_ar", "places"]);
       id(l, lw, otherIds);
-      str(l, "name_en", lw);
-      str(l, "name_ar", lw);
+      // Both names "" means "no location": its places are listed straight under the category.
+      if (!(l.name_en === "" && l.name_ar === "")) {
+        str(l, "name_en", lw);
+        str(l, "name_ar", lw);
+      }
       if (!Array.isArray(l.places)) return errors.push(`${lw}: "places" must be a list`);
       if (l.places.length === 0) warnings.push(`${lw}: has no places, so it won't be shown`);
 

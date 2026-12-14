@@ -2662,8 +2662,8 @@
         },
         {
           "id": "location-tbc",
-          "name_en": "Location to be confirmed",
-          "name_ar": "الموقع غير محدد بعد",
+          "name_en": "",
+          "name_ar": "",
           "places": [
             {
               "id": "location-tbc--matcha-street",
@@ -2709,7 +2709,7 @@
               "id": "location-tbc--arit",
               "name_en": "Arit",
               "name_ar": "اريت",
-              "type": "store",
+              "type": "food",
               "available_from": null,
               "available_to": null
             }

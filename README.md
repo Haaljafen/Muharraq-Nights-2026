@@ -96,6 +96,9 @@ Add an object to the `places` list of the right location. Remember the comma bet
 The order in the file is the order on the site. A new location is the same idea: add
 `{ "id": ..., "name_en": ..., "name_ar": ..., "places": [ ... ] }` to a category's `locations` list.
 
+If you don't know where a place is, put it in a location whose `name_en` and `name_ar` are both `""`.
+Its places are then listed directly under the category, with no location shown (see `location-tbc` in "Other Places").
+
 Then run `npm run check-data`, commit and push.
 
 ### ⚠️ The one rule: never change an existing `id`
