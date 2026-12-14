@@ -2659,6 +2659,61 @@
               "available_to": null
             }
           ]
+        },
+        {
+          "id": "location-tbc",
+          "name_en": "Location to be confirmed",
+          "name_ar": "الموقع غير محدد بعد",
+          "places": [
+            {
+              "id": "location-tbc--matcha-street",
+              "name_en": "Matcha Street",
+              "name_ar": "ماتشا ستريت",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "location-tbc--merge",
+              "name_en": "Merge",
+              "name_ar": "ميرج",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "location-tbc--akkas",
+              "name_en": "Akkas",
+              "name_ar": "عكاس",
+              "type": "experience",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "location-tbc--spicy-sauce",
+              "name_en": "Spicy Sauce",
+              "name_ar": "سبايسي صوص",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "location-tbc--murabba",
+              "name_en": "Murabba",
+              "name_ar": "مرباع",
+              "type": "food",
+              "available_from": null,
+              "available_to": null
+            },
+            {
+              "id": "location-tbc--arit",
+              "name_en": "Arit",
+              "name_ar": "اريت",
+              "type": "store",
+              "available_from": null,
+              "available_to": null
+            }
+          ]
         }
       ]
     }

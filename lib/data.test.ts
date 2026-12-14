@@ -13,7 +13,7 @@ test("places.json is valid and has the expected contents", () => {
   const { errors } = validatePlaces(file);
   assert.deepEqual(errors, []);
   const places = flattenPlaces(file);
-  assert.equal(places.length, 261);
+  assert.equal(places.length, 267);
   assert.equal(places.filter((p) => p.name_en === "Exhibition: Ya Maal - Ishaq Madan").length, 4);
   const madCow = places.find((p) => p.name_en === "Mad Cow")!;
   assert.deepEqual([madCow.available_from, madCow.available_to, madCow.type], ["2026-12-16", "2026-12-30", "food"]);
